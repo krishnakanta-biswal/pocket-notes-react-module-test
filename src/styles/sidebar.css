@@ -1,0 +1,187 @@
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 30%;
+  min-width: 300px;
+  height: 100vh;
+  border-right: 1px solid #e5e5e5;
+  padding: 25px 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+}
+
+/* ================= LOGO ================= */
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* ================= GROUP LIST ================= */
+.groups {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* Scrollbar clean */
+.groups::-webkit-scrollbar {
+  width: 6px;
+}
+
+.groups::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* ================= GROUP ITEM ================= */
+.group {
+  display: flex;
+  align-items: center;
+  padding: 12px 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  transition: 0.2s ease;
+}
+
+.group:hover {
+  background: #f2f2ff;
+}
+
+.group.active {
+  background: #e8e6ff;
+}
+
+/* Circle avatar */
+.circle {
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ================= ADD BUTTON ================= */
+.add-button {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #16008B;
+  color: white;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.2s ease;
+}
+
+.add-button:hover {
+  transform: scale(1.05);
+}
+
+/* ================= MODAL OVERLAY ================= */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* ================= MODAL ================= */
+.modal {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.modal h3 {
+  margin-bottom: 15px;
+}
+
+.modal input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.modal input:focus {
+  border-color: #16008B;
+  outline: none;
+}
+
+/* ================= COLOR PICKER ================= */
+.color-picker {
+  margin-bottom: 15px;
+}
+
+.color-picker p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.colors {
+  display: flex;
+  gap: 10px;
+}
+
+.color-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.2s ease;
+}
+
+.color-circle.selected {
+  border: 2px solid black;
+}
+
+/* ================= CREATE BUTTON ================= */
+.create-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #16008B;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.create-btn:hover {
+  opacity: 0.9;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-width: unset;
+    height: 100vh;
+  }
+
+  .add-button {
+    bottom: 20px;
+    right: 20px;
+  }
+}
